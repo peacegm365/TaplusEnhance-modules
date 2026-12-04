@@ -7,13 +7,13 @@
       "name": "夸克分享链接",
       "package": "",
       "trigger": "https?://pan\\.quark\\.cn/s/[A-Za-z0-9]+",
-      "extract": "(https?://pan\\.quark\\.cn/s/[A-Za-z0-9]+)",
-      "template": "${url:r1}",
+      "extract": "",
+      "template": "${url:input}",
       "enabled": true,
       "pageId": "访问网盘",
       "switchTitle": "夸克分享链接",
       "author": "peacegm365",
-      "version": 3,
+      "version": 4,
       "versionName": "1.2",
       "description": "识别夸克网盘分享链接，整链交给应用自行解析。"
     }

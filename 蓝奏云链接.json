@@ -7,13 +7,13 @@
       "name": "蓝奏云链接",
       "package": "",
       "trigger": "https?://(?:[a-z0-9-]+\\.)*(?:lanzou[a-z]?|ilanzou)\\.(?:com|net|org|cn)/[A-Za-z0-9]+",
-      "extract": "(https?://[^\\s]+)",
-      "template": "${url:r1}",
+      "extract": "",
+      "template": "${url:input}",
       "enabled": true,
       "pageId": "访问网盘",
       "switchTitle": "蓝奏云链接",
       "author": "peacegm365",
-      "version": 2,
+      "version": 3,
       "versionName": "1.1",
       "description": "兼容蓝奏云各轮换域名与优享版。"
     }
