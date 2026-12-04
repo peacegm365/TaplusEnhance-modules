@@ -1,0 +1,21 @@
+{
+  "format": "taplus-custom-rules",
+  "schemaVersion": 1,
+  "rules": [
+    {
+      "id": "d8e9f0a1-3b4c-4d5e-9f0a-1b2c3d4e5f03",
+      "name": "磁力链接",
+      "package": "com.xunlei.downloadprovider",
+      "trigger": "magnet:\\?xt=urn:btih:[A-Za-z0-9]{32,40}",
+      "extract": "",
+      "template": "${match}",
+      "enabled": true,
+      "pageId": "访问网盘",
+      "switchTitle": "磁力链接",
+      "author": "peacegm365",
+      "version": 1,
+      "versionName": "1.0",
+      "description": "把磁力链接交给迅雷处理。"
+    }
+  ]
+}
