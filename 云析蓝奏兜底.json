@@ -4,7 +4,7 @@
   "rules": [
     {
       "id": "7c416d28-5ba9-47c8-8191-67d68346abf7",
-      "name": "云析 · 蓝奏云兜底",
+      "name": "云析蓝奏兜底",
       "package": "com.yunx.app",
       "trigger": "https?://(?:[a-z0-9-]+\\.)*(?:lanzou[a-z]?|lan[zs]o[ux]|lanzn)\\.(?:com|net|org|cn)/[^\\s]+",
       "extract": "",
