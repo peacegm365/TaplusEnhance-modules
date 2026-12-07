@@ -1,0 +1,21 @@
+{
+  "format": "taplus-custom-rules",
+  "schemaVersion": 1,
+  "rules": [
+    {
+      "id": "8432f0bf-74c6-4864-942f-023523c3b726",
+      "name": "小米下载管理 · eD2k",
+      "package": "com.android.providers.downloads.ui",
+      "author": "凤莞",
+      "version": 1,
+      "versionName": "1.0",
+      "description": "识别 eD2k 文件链接，点击后交给小米下载管理。",
+      "trigger": "\\bed2k://(\\|file\\|[^|\\r\\n]+\\|[0-9]+\\|[A-Fa-f0-9]{32}\\|(?:[^\\s<>\"“”‘’，。！？；、（）【】]*?\\|)?/)",
+      "extract": "\\bed2k://(\\|file\\|[^|\\r\\n]+\\|[0-9]+\\|[A-Fa-f0-9]{32}\\|(?:[^\\s<>\"“”‘’，。！？；、（）【】]*?\\|)?/)",
+      "template": "ed2k://${raw:r1}",
+      "pageId": "小米下载管理",
+      "switchTitle": "eD2k",
+      "enabled": true
+    }
+  ]
+}

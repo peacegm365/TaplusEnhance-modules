@@ -1,0 +1,21 @@
+{
+  "format": "taplus-custom-rules",
+  "schemaVersion": 1,
+  "rules": [
+    {
+      "id": "281eb97e-4526-4257-8838-4846cf76df79",
+      "name": "小米下载管理 · FTP",
+      "package": "com.android.providers.downloads.ui",
+      "author": "凤莞",
+      "version": 1,
+      "versionName": "1.0",
+      "description": "识别 FTP 下载链接，点击后交给小米下载管理。",
+      "trigger": "\\bftp://([^\\s<>\"“”‘’，。！？；、（）【】]+?)(?=$|[\\s<>\"“”‘’，。！？；、（）【】]|[),.!;\\]](?=$|\\s))",
+      "extract": "\\bftp://([^\\s<>\"“”‘’，。！？；、（）【】]+?)(?=$|[\\s<>\"“”‘’，。！？；、（）【】]|[),.!;\\]](?=$|\\s))",
+      "template": "ftp://${raw:r1}",
+      "pageId": "小米下载管理",
+      "switchTitle": "FTP",
+      "enabled": true
+    }
+  ]
+}
